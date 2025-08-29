@@ -1,5 +1,5 @@
-아래 Markdown 문법을 찾아보고 연습할 것 
-[참고](https://docs.github.com/ko/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+아래 Markdown 문법을 찾아보고 연습할 것  
+[참고자료](https://docs.github.com/ko/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 - 제목 만들기
   - 문서에 적절한 제목(Heading) 지정 연습
