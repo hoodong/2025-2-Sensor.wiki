@@ -1,1 +1,1 @@
-Welcome to the 2025-2 Sensor Engineering wiki!
+2025년 2학기 센서공학 위키
